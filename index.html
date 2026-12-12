@@ -16,37 +16,159 @@
 </head>
 <body>
   <main class="app">
-    <div class="screen">
-      <div id="history" class="history"></div>
-      <div id="display" class="display">0</div>
-    </div>
-    <div class="keys">
-      <button class="key fn" data-action="clear">C</button>
-      <button class="key fn" data-action="backspace">⌫</button>
-      <button class="key fn" data-action="percent">%</button>
-      <button class="key op" data-op="/">÷</button>
+    <nav class="tabs">
+      <button class="tab active" data-mode="basic">Обычный</button>
+      <button class="tab" data-mode="frac">Дроби</button>
+      <button class="tab" data-mode="sci">Инженерный</button>
+      <button class="tab" data-mode="cplx">Комплексные</button>
+    </nav>
 
-      <button class="key" data-digit="7">7</button>
-      <button class="key" data-digit="8">8</button>
-      <button class="key" data-digit="9">9</button>
-      <button class="key op" data-op="*">×</button>
+    <section class="panel active" id="panel-basic">
+      <div class="screen">
+        <div class="history"></div>
+        <div class="display">0</div>
+      </div>
+      <div class="keys">
+        <button class="key fn" data-key="clear">C</button>
+        <button class="key fn" data-key="back">⌫</button>
+        <button class="key fn" data-key="pct">%</button>
+        <button class="key op" data-key="/">÷</button>
 
-      <button class="key" data-digit="4">4</button>
-      <button class="key" data-digit="5">5</button>
-      <button class="key" data-digit="6">6</button>
-      <button class="key op" data-op="-">−</button>
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key op" data-key="*">×</button>
 
-      <button class="key" data-digit="1">1</button>
-      <button class="key" data-digit="2">2</button>
-      <button class="key" data-digit="3">3</button>
-      <button class="key op" data-op="+">+</button>
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key op" data-key="-">−</button>
 
-      <button class="key fn" data-action="negate">±</button>
-      <button class="key" data-digit="0">0</button>
-      <button class="key" data-action="dot">.</button>
-      <button class="key eq" data-action="equals">=</button>
-    </div>
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key op" data-key="+">+</button>
+
+        <button class="key fn" data-key="neg">±</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key" data-key="dot">.</button>
+        <button class="key eq" data-key="=">=</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-frac">
+      <div class="screen">
+        <div class="history"></div>
+        <div class="frac">
+          <span class="frac-num">0</span>
+          <span class="frac-den">1</span>
+        </div>
+        <div class="sub"></div>
+      </div>
+      <div class="keys">
+        <button class="key fn" data-key="clear">C</button>
+        <button class="key fn" data-key="back">⌫</button>
+        <button class="key fn" data-key="neg">±</button>
+        <button class="key op" data-key="/">÷</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key op" data-key="*">×</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key op" data-key="-">−</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key op" data-key="+">+</button>
+
+        <button class="key fn wide" data-key="frac">a⁄b</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key eq" data-key="=">=</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-sci">
+      <div class="screen">
+        <div class="history"></div>
+        <div class="display">0</div>
+      </div>
+      <div class="keys">
+        <button class="key fn" data-key="sq">x²</button>
+        <button class="key fn" data-key="sqrt">√</button>
+        <button class="key fn" data-key="ln">ln</button>
+        <button class="key fn" data-key="log">log</button>
+
+        <button class="key fn" data-key="clear">C</button>
+        <button class="key fn" data-key="back">⌫</button>
+        <button class="key fn" data-key="neg">±</button>
+        <button class="key op" data-key="/">÷</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key op" data-key="*">×</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key op" data-key="-">−</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key op" data-key="+">+</button>
+
+        <button class="key op" data-key="^">xʸ</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key" data-key="dot">.</button>
+        <button class="key eq" data-key="=">=</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-cplx">
+      <div class="screen">
+        <div class="history"></div>
+        <div class="display">0</div>
+        <div class="hint"></div>
+        <div class="trig" hidden></div>
+      </div>
+      <div class="keys">
+        <button class="key fn" data-key="clear">C</button>
+        <button class="key fn" data-key="back">⌫</button>
+        <button class="key fn" data-key="neg">±</button>
+        <button class="key op" data-key="/">÷</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key op" data-key="*">×</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key op" data-key="-">−</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key op" data-key="+">+</button>
+
+        <button class="key fn" data-key="i">i</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key" data-key="dot">.</button>
+        <button class="key eq" data-key="=">=</button>
+
+        <button class="key full" data-key="trig">→ тригонометрическая форма</button>
+      </div>
+    </section>
   </main>
+  <script src="fraction.js"></script>
+  <script src="complex.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

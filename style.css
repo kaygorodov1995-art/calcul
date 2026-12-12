@@ -34,9 +34,9 @@ body {
   flex-direction: column;
   justify-content: flex-end;
   align-items: flex-end;
-  padding: 24px 20px 12px;
-  min-height: 120px;
-  overflow: hidden;
+  padding: 16px 20px 8px;
+  min-height: 96px;
+  overflow-y: auto;
 }
 
 .history {
@@ -102,4 +102,108 @@ body {
   background: #22d3ee;
   color: #0f172a;
   font-weight: 600;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 10px 16px 0;
+}
+
+.tab {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: #64748b;
+  font-family: inherit;
+  font-size: 0.82rem;
+  padding: 10px 2px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.tab.active {
+  background: #1e293b;
+  color: #22d3ee;
+}
+
+.panel {
+  display: none;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.panel.active {
+  display: flex;
+}
+
+.key.wide {
+  grid-column: span 2;
+}
+
+.key.full {
+  grid-column: 1 / -1;
+  height: min(12vw, 56px);
+  font-size: 1.05rem;
+  background: #164e63;
+  color: #22d3ee;
+}
+
+#panel-sci .key {
+  height: min(13vw, 62px);
+  font-size: 1.25rem;
+  border-radius: 16px;
+}
+
+#panel-sci .key.op {
+  font-size: 1.4rem;
+}
+
+.frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+  font-size: clamp(1.8rem, 9vw, 2.8rem);
+  font-weight: 300;
+  line-height: 1.25;
+  max-width: 100%;
+}
+
+.frac-num,
+.frac-den {
+  padding: 0 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.frac-den {
+  border-top: 2px solid #e2e8f0;
+}
+
+.sub {
+  color: #64748b;
+  font-size: 1rem;
+  min-height: 1.3em;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hint {
+  color: #475569;
+  font-size: 0.8rem;
+  min-height: 1.2em;
+}
+
+.trig {
+  color: #93c5fd;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: right;
+  white-space: pre-line;
 }
