@@ -208,5 +208,6 @@ document.addEventListener('keydown', e => {
 });
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js');
+  // в APK страница открыта по file://, где service worker недоступен; офлайн там обеспечивают assets
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
