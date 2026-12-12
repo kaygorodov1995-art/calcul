@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>Установка калькулятора</title>
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .install {
+      width: 100%;
+      max-width: 480px;
+      padding: 32px 20px calc(24px + env(safe-area-inset-bottom));
+    }
+    .install h1 {
+      font-weight: 300;
+      font-size: 2rem;
+      margin: 0 0 8px;
+    }
+    .lead {
+      color: #94a3b8;
+      line-height: 1.5;
+      margin: 0 0 24px;
+    }
+    .btn {
+      display: block;
+      background: #22d3ee;
+      color: #0f172a;
+      text-align: center;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      padding: 18px 16px;
+      border-radius: 18px;
+      margin-bottom: 28px;
+    }
+    .btn:active {
+      filter: brightness(1.2);
+    }
+    .steps {
+      line-height: 1.55;
+      padding-left: 22px;
+      margin: 0 0 28px;
+    }
+    .steps li {
+      margin-bottom: 12px;
+    }
+    .alt, .fallback {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    .install a:not(.btn) {
+      color: #22d3ee;
+    }
+  </style>
+</head>
+<body>
+  <main class="install">
+    <h1>Калькулятор</h1>
+    <p class="lead">Приложение для Android 7 и новее. Все файлы упакованы внутри
+      APK — после установки интернет не нужен.</p>
+
+    <a class="btn" href="calcul.apk" download>Скачать APK (≈60 КБ)</a>
+
+    <ol class="steps">
+      <li>Нажмите кнопку выше — файл <b>calcul.apk</b> скачается (обычно в папку
+        «Загрузки»).</li>
+      <li>Откройте скачанный файл: нажмите «Открыть» в уведомлении о загрузке
+        или найдите <b>calcul.apk</b> в приложении «Файлы» / «Загрузки».</li>
+      <li>Если Android спросит разрешение — включите «Установка из неизвестных
+        источников» для приложения, из которого открыли файл (Chrome или
+        «Файлы»), и вернитесь назад.</li>
+      <li>Нажмите «Установить». Ярлык «Калькулятор» появится среди приложений.</li>
+    </ol>
+
+    <p class="alt">Не хотите APK? <a href="./">Откройте веб-версию</a> и установите
+      её как приложение: Android Chrome → меню ⋮ → «Установить приложение»;
+      iPhone Safari → «Поделиться» → «На экран "Домой"».</p>
+
+    <p class="fallback">Запасная прямая ссылка на файл в репозитории:
+      <a href="https://github.com/kaygorodov1995-art/calcul/raw/main/calcul.apk">calcul.apk на GitHub</a>.</p>
+  </main>
+</body>
+</html>
