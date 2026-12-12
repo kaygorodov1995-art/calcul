@@ -184,6 +184,10 @@ body {
   border-top: 2px solid #e2e8f0;
 }
 
+.frac[hidden] {
+  display: none;
+}
+
 .sub {
   color: #64748b;
   font-size: 1rem;
